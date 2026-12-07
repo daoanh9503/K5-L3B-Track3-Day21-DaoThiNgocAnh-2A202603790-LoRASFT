@@ -4,7 +4,7 @@ Tên nhóm: (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Day21-DaoThiNgocAnh
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Đào Thị Ngọc Ánh (trưởng nhóm) | 2A202603790 | Làm toàn bộ CP1–CP4 và báo cáo | chưa |
+| 1 | Đào Thị Ngọc Ánh (trưởng nhóm) | 2A202603790 | Làm toàn bộ CP1–CP4 và báo cáo | có |
 
 # Cá nhân
 
